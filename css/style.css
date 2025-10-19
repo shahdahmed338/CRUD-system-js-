@@ -1,0 +1,49 @@
+h1{
+ font-family: "Pacifico", cursive;
+border-bottom: 2px dotted black ;
+font-size: 50px;
+font-weight: 500;
+
+}
+body{
+ font-family: "PT Sans Caption", sans-serif;
+}
+h2{
+  font-family: "Righteous", sans-serif;
+}
+section{
+    background-color: #F7ECDE;
+    min-height: 100vh;
+}
+h1::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 10px;
+  transform: translateX(-50%);
+  width: 260px;
+  height: 25%;
+  background-color: #FEC260;
+  z-index: -1;
+  transition: all .5s;
+}
+h1:hover::before{
+height: 50%;
+}
+h2{
+ background-image: linear-gradient(to right,#3ca55c, #b5ac49);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 25px;
+  font-weight: 500;
+}
+.div-btn{
+    border-bottom: 2px dotted black ;
+}
+.table{
+    width: 85%;
+}
+.form-control:focus{
+      box-shadow: 0 0 0 .25rem #fec16079;
+      border-color: gray;
+}
